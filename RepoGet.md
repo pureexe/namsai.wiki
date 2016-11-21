@@ -2,7 +2,7 @@ RepoGet
 
 Type | Data 
 ------|----------
-URL | /repo/:id
+URL | /repos/:id
 Method | get
 Parameter | (NONE)
 Fields | id,name,description,private
