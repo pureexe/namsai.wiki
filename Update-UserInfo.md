@@ -1,8 +1,8 @@
-Update user info
+Update user info (alias is username or id)
 
 Type | Data 
 ------|----------
-URL | /users/:username
+URL | /users/:alias
 Method | POST
-Parameter | id,username,name,email,bio,picture
+Parameter | username,name,email,bio,picture
 Fields | id
